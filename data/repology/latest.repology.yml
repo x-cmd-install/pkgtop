@@ -77,6 +77,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: pkgtop
+  visiblename: pkgtop
+  version: 2.5.1
+  origversion: null
+  status: newest
+  summary: Interactive package manager and resource monitor designed for the GNU/Linux
+  maintainers:
+    - ravi-arnan@github
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: pkgtop
   visiblename: pkgtop
@@ -98,6 +109,30 @@
   summary: Interactive package manager and resource monitor
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: pkgtop
+  binname: pkgtop
+  visiblename: pkgtop
+  version: 2.5.1
+  origversion: 2.5.1-2
+  status: newest
+  summary: Interactive package manager & resource monitor
+  maintainers:
+    - orhun@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: pkgtop-git
+  binname: pkgtop-git
+  visiblename: pkgtop-git
+  version: 2.5.1.r0.ga367254
+  origversion: 2.5.1.r0.ga367254-1
+  status: rolling
+  summary: Interactive package manager & resource monitor (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: pkgtop
